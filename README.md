@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/0002-add-two-numbers) |
+| [0029-divide-two-integers](https://github.com/Srijan12345-hue/leetcode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Srijan12345-hue/leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Srijan12345-hue/leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Srijan12345-hue/leetcode/tree/master/0189-rotate-array) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Srijan12345-hue/leetcode/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/Srijan12345-hue/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0136-single-number) |
