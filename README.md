@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Srijan12345-hue/leetcode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/Srijan12345-hue/leetcode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0227-basic-calculator-ii) |
+| [0231-power-of-two](https://github.com/Srijan12345-hue/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/Srijan12345-hue/leetcode/tree/master/0282-expression-add-operators) |
 | [0836-rectangle-overlap](https://github.com/Srijan12345-hue/leetcode/tree/master/0836-rectangle-overlap) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Srijan12345-hue/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Srijan12345-hue/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/Srijan12345-hue/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srijan12345-hue/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -468,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Srijan12345-hue/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Srijan12345-hue/leetcode/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/Srijan12345-hue/leetcode/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/Srijan12345-hue/leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Srijan12345-hue/leetcode/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/1922-count-good-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
