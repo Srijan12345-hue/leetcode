@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Srijan12345-hue/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Srijan12345-hue/leetcode/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Srijan12345-hue/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/Srijan12345-hue/leetcode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0118-pascals-triangle) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Srijan12345-hue/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Srijan12345-hue/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Srijan12345-hue/leetcode/tree/master/0053-maximum-subarray) |
+| [0085-maximal-rectangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/Srijan12345-hue/leetcode/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Srijan12345-hue/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -467,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Srijan12345-hue/leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Srijan12345-hue/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/Srijan12345-hue/leetcode/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0085-maximal-rectangle) |
 | [0835-image-overlap](https://github.com/Srijan12345-hue/leetcode/tree/master/0835-image-overlap) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Srijan12345-hue/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -547,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Srijan12345-hue/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Srijan12345-hue/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Srijan12345-hue/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/Srijan12345-hue/leetcode/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/Srijan12345-hue/leetcode/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/Srijan12345-hue/leetcode/tree/master/0225-implement-stack-using-queues) |
@@ -707,6 +711,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Srijan12345-hue/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Srijan12345-hue/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/Srijan12345-hue/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/Srijan12345-hue/leetcode/tree/master/0901-online-stock-span) |
