@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Srijan12345-hue/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Srijan12345-hue/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2542-maximum-subsequence-score](https://github.com/Srijan12345-hue/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Srijan12345-hue/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/Srijan12345-hue/leetcode/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2542-maximum-subsequence-score](https://github.com/Srijan12345-hue/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srijan12345-hue/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srijan12345-hue/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Srijan12345-hue/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -315,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Srijan12345-hue/leetcode/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/Srijan12345-hue/leetcode/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Srijan12345-hue/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Srijan12345-hue/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -533,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1834-single-threaded-cpu](https://github.com/Srijan12345-hue/leetcode/tree/master/1834-single-threaded-cpu) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2542-maximum-subsequence-score](https://github.com/Srijan12345-hue/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Srijan12345-hue/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -744,6 +749,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1405-longest-happy-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1405-longest-happy-string) |
 | [1834-single-threaded-cpu](https://github.com/Srijan12345-hue/leetcode/tree/master/1834-single-threaded-cpu) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2542-maximum-subsequence-score](https://github.com/Srijan12345-hue/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Srijan12345-hue/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Bucket Sort
