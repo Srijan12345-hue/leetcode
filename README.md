@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/Srijan12345-hue/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Srijan12345-hue/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Srijan12345-hue/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/Srijan12345-hue/leetcode/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -748,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Srijan12345-hue/leetcode/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [1405-longest-happy-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1405-longest-happy-string) |
 | [1834-single-threaded-cpu](https://github.com/Srijan12345-hue/leetcode/tree/master/1834-single-threaded-cpu) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srijan12345-hue/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2542-maximum-subsequence-score](https://github.com/Srijan12345-hue/leetcode/tree/master/2542-maximum-subsequence-score) |
