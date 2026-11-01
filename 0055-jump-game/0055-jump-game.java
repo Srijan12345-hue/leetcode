@@ -2,22 +2,15 @@ class Solution {
     public boolean canJump(int[] nums) {
         int n= nums.length;
 
-        boolean [] t= new boolean[n+1];
+        int maxreacheable=0;
 
-        Arrays.fill( t, false);
-
-        t[0]= true;
-        
-
-        for(int i=1; i< n+1; i++){
-
-            for(int j= i-1; j>= 0; j--){
-            if(t[j]== true && j + nums[j] >= i){
-                t[i]= true;
-                break;
+        for(int i=0; i< n; i++){
+            if(i > maxreacheable){
+                return false;
             }
-            }
+
+            maxreacheable= Math.max(maxreacheable, i + nums[i]);
         }
-        return t[n-1];
+        return true;
     }
 }
