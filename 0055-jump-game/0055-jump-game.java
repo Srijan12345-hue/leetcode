@@ -1,40 +1,23 @@
-import java.util.*;
-
 class Solution {
+    public boolean canJump(int[] nums) {
+        int n= nums.length;
 
-    int[] dp;
-    int n;
+        boolean [] t= new boolean[n+1];
 
-    private boolean solve(int idx, int[] nums) {
+        Arrays.fill( t, false);
 
-        if (idx >= n - 1) {
-            return true;
-        }
+        t[0]= true;
+        
 
-        if (dp[idx] != -1) {
-            return dp[idx] == 1;
-        }
+        for(int i=1; i< n+1; i++){
 
-        for (int i = 1; i <= nums[idx]; i++) {
-
-            if (idx + i < n && solve(idx + i, nums)) {
-                dp[idx] = 1;
-                return true;
+            for(int j= i-1; j>= 0; j--){
+            if(t[j]== true && j + nums[j] >= i){
+                t[i]= true;
+                break;
+            }
             }
         }
-
-        dp[idx] = 0;
-        return false;
-    }
-
-    public boolean canJump(int[] nums) {
-
-        n = nums.length;
-
-        dp = new int[n];
-
-        Arrays.fill(dp, -1);
-
-        return solve(0, nums);
+        return t[n-1];
     }
 }
