@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/Srijan12345-hue/leetcode/tree/master/0605-can-place-flowers) |
 | [0611-valid-triangle-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/Srijan12345-hue/leetcode/tree/master/0621-task-scheduler) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0648-replace-words](https://github.com/Srijan12345-hue/leetcode/tree/master/0648-replace-words) |
 | [0658-find-k-closest-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Srijan12345-hue/leetcode/tree/master/0704-binary-search) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/Srijan12345-hue/leetcode/tree/master/0282-expression-add-operators) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Srijan12345-hue/leetcode/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Srijan12345-hue/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/Srijan12345-hue/leetcode/tree/master/0506-relative-ranks) |
 | [0611-valid-triangle-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/Srijan12345-hue/leetcode/tree/master/0621-task-scheduler) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0767-reorganize-string](https://github.com/Srijan12345-hue/leetcode/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Srijan12345-hue/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
