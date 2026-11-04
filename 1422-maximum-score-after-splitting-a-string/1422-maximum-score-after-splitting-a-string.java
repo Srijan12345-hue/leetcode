@@ -1,30 +1,32 @@
 class Solution {
     public int maxScore(String s) {
-        int n= s.length();
-        int  max= Integer.MIN_VALUE;
+        int n = s.length();
+        int max = Integer.MIN_VALUE;
 
+        int total_ones = 0;
 
-        for(int i=0; i<= n-2; i++){
-            // from 0 to i count of zeros
-
-            int count_zeros=0;
-            for(int j=0; j<= i; j++){
-                if(s.charAt(j)== '0'){
-                    count_zeros ++;
-                }
+        for (int i = 0; i < n; i++) {
+            if (s.charAt(i) == '1') {
+                total_ones++;
             }
-            // from i to n count of one\
-
-            int count_ones=0;
-            for(int k= i+1; k< n; k++){
-                if(s.charAt(k)=='1'){
-                    count_ones ++;
-                }
-            }
-            max= Math.max(max, count_zeros+ count_ones);
-
-
         }
+
+        int zero = 0;
+        int one = 0;
+
+        for (int i = 0; i <= n - 2; i++) {
+
+            if (s.charAt(i) == '0') {
+                zero++;
+            } else {
+                one++;
+            }
+
+            int rightones = total_ones - one;
+
+            max = Math.max(max, zero + rightones);
+        }
+
         return max;
     }
 }
