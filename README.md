@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/Srijan12345-hue/leetcode/tree/master/1927-sum-game) |
 | [2409-count-days-spent-together](https://github.com/Srijan12345-hue/leetcode/tree/master/2409-count-days-spent-together) |
 | [2427-number-of-common-factors](https://github.com/Srijan12345-hue/leetcode/tree/master/2427-number-of-common-factors) |
+| [2769-find-the-maximum-achievable-number](https://github.com/Srijan12345-hue/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Srijan12345-hue/leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Srijan12345-hue/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3524-find-x-value-of-array-i) |
