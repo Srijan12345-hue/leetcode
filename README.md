@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0376-wiggle-subsequence](https://github.com/Srijan12345-hue/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0407-trapping-rain-water-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Srijan12345-hue/leetcode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/Srijan12345-hue/leetcode/tree/master/0135-candy) |
+| [0376-wiggle-subsequence](https://github.com/Srijan12345-hue/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0402-remove-k-digits](https://github.com/Srijan12345-hue/leetcode/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Srijan12345-hue/leetcode/tree/master/0455-assign-cookies) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Srijan12345-hue/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Srijan12345-hue/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Srijan12345-hue/leetcode/tree/master/0152-maximum-product-subarray) |
+| [0376-wiggle-subsequence](https://github.com/Srijan12345-hue/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Srijan12345-hue/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0845-longest-mountain-in-array](https://github.com/Srijan12345-hue/leetcode/tree/master/0845-longest-mountain-in-array) |
