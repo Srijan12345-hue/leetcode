@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Srijan12345-hue/leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Srijan12345-hue/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Srijan12345-hue/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Srijan12345-hue/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Srijan12345-hue/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Srijan12345-hue/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Srijan12345-hue/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0948-bag-of-tokens](https://github.com/Srijan12345-hue/leetcode/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Srijan12345-hue/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/Srijan12345-hue/leetcode/tree/master/1323-maximum-69-number) |
 | [1386-cinema-seat-allocation](https://github.com/Srijan12345-hue/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Srijan12345-hue/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Srijan12345-hue/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Srijan12345-hue/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/Srijan12345-hue/leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -571,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Srijan12345-hue/leetcode/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Srijan12345-hue/leetcode/tree/master/0767-reorganize-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Srijan12345-hue/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1267-count-servers-that-communicate](https://github.com/Srijan12345-hue/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Srijan12345-hue/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -658,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Srijan12345-hue/leetcode/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Srijan12345-hue/leetcode/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Srijan12345-hue/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1331-rank-transform-of-an-array](https://github.com/Srijan12345-hue/leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -896,6 +901,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0786-k-th-smallest-prime-fraction](https://github.com/Srijan12345-hue/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Srijan12345-hue/leetcode/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Srijan12345-hue/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
+| [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1405-longest-happy-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1405-longest-happy-string) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Srijan12345-hue/leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1834-single-threaded-cpu](https://github.com/Srijan12345-hue/leetcode/tree/master/1834-single-threaded-cpu) |
