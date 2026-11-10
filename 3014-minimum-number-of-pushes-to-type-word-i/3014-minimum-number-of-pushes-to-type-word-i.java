@@ -6,7 +6,7 @@ class Solution {
         int[] freq = new int[26];
 
         for (char ch : word.toCharArray()) {
-            freq[ch - 'a']++;
+            freq[ch - 'a']=1;
         }
 
         Arrays.sort(freq);
