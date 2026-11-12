@@ -1,49 +1,50 @@
+
 class Solution {
     public void nextPermutation(int[] nums) {
 
         int n = nums.length;
 
-        // Step 1: Find the first decreasing element from right
-        int ind = -1;
+        // Step 1: Find the pivot
+        int gind = -1;
 
-        for (int i = n - 2; i >= 0; i--) {
-            if (nums[i] < nums[i + 1]) {
-                ind = i;
+        for (int i = n - 1; i > 0; i--) {
+            if (nums[i] > nums[i - 1]) {
+                gind = i - 1;
                 break;
             }
         }
 
-        // Step 2: If no such index exists,
-        // array is in descending order.
-        if (ind == -1) {
+        // Step 2: If no pivot exists, reverse entire array
+        if (gind == -1) {
             reverse(nums, 0, n - 1);
             return;
         }
 
-        // Step 3: Find the smallest element greater than nums[ind]
-        // from the right side.
-        for (int i = n - 1; i > ind; i--) {
-            if (nums[i] > nums[ind]) {
-                swap(nums, i, ind);
+        // Step 3: Find the smallest greater element from right
+        int sind = -1;
+
+        for (int i = n - 1; i > gind; i--) {
+            if (nums[i] > nums[gind]) {
+                sind = i;
                 break;
             }
         }
 
-        // Step 4: Reverse the part after ind
-        reverse(nums, ind + 1, n - 1);
+        // Step 4: Swap
+        int temp = nums[gind];
+        nums[gind] = nums[sind];
+        nums[sind] = temp;
+
+        // Step 5: Reverse the suffix
+        reverse(nums, gind + 1, n - 1);
     }
 
-    // Swap two elements
-    private void swap(int[] nums, int i, int j) {
-        int temp = nums[i];
-        nums[i] = nums[j];
-        nums[j] = temp;
-    }
-
-    // Reverse array from left to right
-    private void reverse(int[] nums, int left, int right) {
+    void reverse(int[] nums, int left, int right) {
         while (left < right) {
-            swap(nums, left, right);
+            int temp = nums[left];
+            nums[left] = nums[right];
+            nums[right] = temp;
+
             left++;
             right--;
         }
