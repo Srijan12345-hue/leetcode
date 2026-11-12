@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2864-maximum-odd-binary-number](https://github.com/Srijan12345-hue/leetcode/tree/master/2864-maximum-odd-binary-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srijan12345-hue/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/Srijan12345-hue/leetcode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Srijan12345-hue/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Srijan12345-hue/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Srijan12345-hue/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -536,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2864-maximum-odd-binary-number](https://github.com/Srijan12345-hue/leetcode/tree/master/2864-maximum-odd-binary-number) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/Srijan12345-hue/leetcode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3498-reverse-degree-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Srijan12345-hue/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Srijan12345-hue/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
