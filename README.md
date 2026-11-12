@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Srijan12345-hue/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/Srijan12345-hue/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [0942-di-string-match](https://github.com/Srijan12345-hue/leetcode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/Srijan12345-hue/leetcode/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Srijan12345-hue/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0871-minimum-number-of-refueling-stops](https://github.com/Srijan12345-hue/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0881-boats-to-save-people](https://github.com/Srijan12345-hue/leetcode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Srijan12345-hue/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0942-di-string-match](https://github.com/Srijan12345-hue/leetcode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/Srijan12345-hue/leetcode/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/Srijan12345-hue/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/Srijan12345-hue/leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Srijan12345-hue/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0940-distinct-subsequences-ii) |
+| [0942-di-string-match](https://github.com/Srijan12345-hue/leetcode/tree/master/0942-di-string-match) |
 | [1021-remove-outermost-parentheses](https://github.com/Srijan12345-hue/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Srijan12345-hue/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -641,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0870-advantage-shuffle](https://github.com/Srijan12345-hue/leetcode/tree/master/0870-advantage-shuffle) |
 | [0876-middle-of-the-linked-list](https://github.com/Srijan12345-hue/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/Srijan12345-hue/leetcode/tree/master/0881-boats-to-save-people) |
+| [0942-di-string-match](https://github.com/Srijan12345-hue/leetcode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/Srijan12345-hue/leetcode/tree/master/0948-bag-of-tokens) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Srijan12345-hue/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Srijan12345-hue/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
