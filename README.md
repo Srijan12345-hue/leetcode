@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1054-distant-barcodes](https://github.com/Srijan12345-hue/leetcode/tree/master/1054-distant-barcodes) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Srijan12345-hue/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/Srijan12345-hue/leetcode/tree/master/1323-maximum-69-number) |
+| [1328-break-a-palindrome](https://github.com/Srijan12345-hue/leetcode/tree/master/1328-break-a-palindrome) |
 | [1383-maximum-performance-of-a-team](https://github.com/Srijan12345-hue/leetcode/tree/master/1383-maximum-performance-of-a-team) |
 | [1386-cinema-seat-allocation](https://github.com/Srijan12345-hue/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Srijan12345-hue/leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
@@ -522,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Srijan12345-hue/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Srijan12345-hue/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1328-break-a-palindrome](https://github.com/Srijan12345-hue/leetcode/tree/master/1328-break-a-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Srijan12345-hue/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1405-longest-happy-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1405-longest-happy-string) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1422-maximum-score-after-splitting-a-string) |
