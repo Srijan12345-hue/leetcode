@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Srijan12345-hue/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0330-patching-array](https://github.com/Srijan12345-hue/leetcode/tree/master/0330-patching-array) |
 | [0347-top-k-frequent-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0376-wiggle-subsequence](https://github.com/Srijan12345-hue/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0406-queue-reconstruction-by-height](https://github.com/Srijan12345-hue/leetcode/tree/master/0406-queue-reconstruction-by-height) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Srijan12345-hue/leetcode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/Srijan12345-hue/leetcode/tree/master/0135-candy) |
 | [0316-remove-duplicate-letters](https://github.com/Srijan12345-hue/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0330-patching-array](https://github.com/Srijan12345-hue/leetcode/tree/master/0330-patching-array) |
 | [0376-wiggle-subsequence](https://github.com/Srijan12345-hue/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0402-remove-k-digits](https://github.com/Srijan12345-hue/leetcode/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/0410-split-array-largest-sum) |
