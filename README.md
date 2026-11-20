@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2952-minimum-number-of-coins-to-be-added](https://github.com/Srijan12345-hue/leetcode/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Srijan12345-hue/leetcode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Srijan12345-hue/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Srijan12345-hue/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2617-minimum-number-of-visited-cells-in-a-grid](https://github.com/Srijan12345-hue/leetcode/tree/master/2617-minimum-number-of-visited-cells-in-a-grid) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Srijan12345-hue/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Srijan12345-hue/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Srijan12345-hue/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Srijan12345-hue/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3524-find-x-value-of-array-i) |
@@ -761,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/Srijan12345-hue/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2952-minimum-number-of-coins-to-be-added](https://github.com/Srijan12345-hue/leetcode/tree/master/2952-minimum-number-of-coins-to-be-added) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Srijan12345-hue/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Srijan12345-hue/leetcode/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Srijan12345-hue/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Srijan12345-hue/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
