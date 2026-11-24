@@ -1,0 +1,36 @@
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+class Solution {
+    int height(TreeNode curr){
+        if(curr== null) return 0;
+         int left= height(curr.left);
+         int right= height(curr.right);
+         return 1+ Math.max(left, right);
+    }
+    public boolean isBalanced(TreeNode root) {
+        // hare in this problem hight is necessary
+
+        if(root== null){
+            return true;
+        }
+         int lefth= height(root.left);
+         int righth=  height(root.right);
+
+         if( Math.abs(lefth- righth) >  1) return false;
+
+         return isBalanced(root.left) && isBalanced(root.right);
+    }
+}
