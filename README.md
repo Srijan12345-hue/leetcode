@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/Srijan12345-hue/leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Srijan12345-hue/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Srijan12345-hue/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Srijan12345-hue/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Srijan12345-hue/leetcode/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1872-stone-game-viii](https://github.com/Srijan12345-hue/leetcode/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srijan12345-hue/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Srijan12345-hue/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/Srijan12345-hue/leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Srijan12345-hue/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -904,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Srijan12345-hue/leetcode/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Srijan12345-hue/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Srijan12345-hue/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Srijan12345-hue/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Srijan12345-hue/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2617-minimum-number-of-visited-cells-in-a-grid](https://github.com/Srijan12345-hue/leetcode/tree/master/2617-minimum-number-of-visited-cells-in-a-grid) |
