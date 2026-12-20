@@ -527,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Srijan12345-hue/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Srijan12345-hue/leetcode/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3360-stone-removal-game](https://github.com/Srijan12345-hue/leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Srijan12345-hue/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -654,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Srijan12345-hue/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Srijan12345-hue/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Srijan12345-hue/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Srijan12345-hue/leetcode/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/Srijan12345-hue/leetcode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Srijan12345-hue/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/3498-reverse-degree-of-a-string) |
