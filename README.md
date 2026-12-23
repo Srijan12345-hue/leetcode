@@ -393,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srijan12345-hue/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Srijan12345-hue/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/Srijan12345-hue/leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
+| [2262-total-appeal-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Srijan12345-hue/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Srijan12345-hue/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2617-minimum-number-of-visited-cells-in-a-grid](https://github.com/Srijan12345-hue/leetcode/tree/master/2617-minimum-number-of-visited-cells-in-a-grid) |
@@ -467,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Srijan12345-hue/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/Srijan12345-hue/leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2262-total-appeal-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Srijan12345-hue/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Srijan12345-hue/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -650,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/Srijan12345-hue/leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Srijan12345-hue/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2409-count-days-spent-together](https://github.com/Srijan12345-hue/leetcode/tree/master/2409-count-days-spent-together) |
