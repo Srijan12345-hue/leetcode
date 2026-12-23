@@ -467,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Srijan12345-hue/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/Srijan12345-hue/leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2262-total-appeal-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Srijan12345-hue/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -647,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Srijan12345-hue/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Srijan12345-hue/leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Srijan12345-hue/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Srijan12345-hue/leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srijan12345-hue/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Srijan12345-hue/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Srijan12345-hue/leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
