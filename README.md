@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Srijan12345-hue/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Srijan12345-hue/leetcode/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/Srijan12345-hue/leetcode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/Srijan12345-hue/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srijan12345-hue/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srijan12345-hue/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Srijan12345-hue/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -1409,4 +1410,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Srijan12345-hue/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Srijan12345-hue/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
